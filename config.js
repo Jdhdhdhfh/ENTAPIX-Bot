@@ -6,9 +6,9 @@ function convertToBool(text, fault = 'true') {
 }
 module.exports = {
 SESSION_ID: process.env.SESSION_ID || "",
-ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/DANUWA-MD/DANUWA-MD/blob/main/images/DANUWA-MD.png?raw=true",
-ALIVE_MSG: process.env.ALIVE_MSG || "*Hello👋 DANUWA-MD Is Alive Now😍*",
-BOT_OWNER: '94776121326',  // Replace with the owner's phone number
+ALIVE_IMG: process.env.ALIVE_IMG || "https://github.com/Jdhdhdhfh/ENTAPIX-Bot/blob/main/images/photo_2026-03-31_15-02-17.jpg?raw=true",
+ALIVE_MSG: process.env.ALIVE_MSG || "*Hello👋 ENTAPIX-BOT Is Online Now😍*",
+BOT_OWNER: '94740576624',  // Replace with the owner's phone number
 
 
 
